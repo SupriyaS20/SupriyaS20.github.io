@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Supriya Sahu — ICT Faculty, STEM Educator &amp; Digital Marketing Executive</title>
-  <meta name="description" content="Portfolio of Supriya Sahu, an ICT Faculty, STEM & Robotics Educator, and Digital Marketing Executive based in Badlapur, Maharashtra." />
+  <title>Supriya Sahu | ICT &amp; STEM Educator · Python &amp; Web Development</title>
+  <meta name="description" content="Explore Supriya Sahu’s portfolio: ICT and STEM education, robotics, Python, web development projects, certifications, and digital marketing experience." />
+  <meta name="theme-color" content="#FAF9F6" />
 
   <!-- Google Fonts: Playfair Display & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -36,6 +37,7 @@
   </script>
 
   <style>
+    img { max-width: 100%; }
     /* Base styling and subtle selection highlight */
     html {
       scroll-behavior: smooth;
@@ -78,6 +80,12 @@
     .reveal-delay-2 { transition-delay: 160ms; }
     .reveal-delay-3 { transition-delay: 240ms; }
 
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
     /* Nav underline transition */
     .nav-link {
       position: relative;
@@ -99,6 +107,7 @@
   </style>
 </head>
 <body class="bg-ivory text-charcoal overflow-x-hidden">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow">Skip to content</a>
 
   <!-- ==================== STICKY NAVIGATION BAR ==================== -->
   <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-transparent">
@@ -152,7 +161,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- ==================== HERO & ABOUT ME SECTION ==================== -->
     <section id="about" class="pt-32 sm:pt-36 pb-20 md:pb-24 px-5 sm:px-8">
       <div class="max-w-6xl mx-auto">
@@ -160,7 +169,7 @@
           <!-- Left Column: Editorial Intro -->
           <div class="lg:col-span-7 space-y-6 reveal">
             <p class="text-xs sm:text-sm font-medium uppercase tracking-[0.18em] text-tealaccent">
-              ICT Faculty &middot; STEM &amp; Robotics Educator &middot; Digital Marketing Executive
+              ICT &amp; STEM Educator &middot; Python &amp; Web Development &middot; Digital Marketing
             </p>
 
             <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-charcoal leading-[1.08]">
@@ -168,7 +177,7 @@
             </h1>
 
             <p class="text-base sm:text-lg text-warmgray leading-relaxed max-w-2xl">
-              Dedicated ICT Faculty and STEM Educator based in Badlapur, Maharashtra, with hands-on experience in computer science instruction, coding, robotics, classroom management, and activity-based learning. I design interactive lessons that nurture students&rsquo; logical thinking and digital literacy—complemented by industry experience in digital marketing, SEO, website management, and integrating AI tools into modern education.
+              I am an ICT and STEM educator and a Bachelor of Computer Applications (BCA) graduate, with experience making technology engaging through practical lessons, coding activities, and robotics projects. Alongside teaching, I am building my skills in Python and web development through hands-on projects. I also bring professional experience in digital marketing, SEO, website management, and content creation. I enjoy connecting education, creativity, and technology to build useful learning experiences.
             </p>
 
             <div class="pt-3 flex flex-wrap items-center gap-4">
@@ -187,6 +196,7 @@
               >
                 Get in Touch
               </a>
+              <a href="https://github.com/SupriyaS20" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-2 py-3 text-sm font-medium text-tealaccent hover:text-tealhover transition-colors">View GitHub Profile ↗</a>
             </div>
           </div>
 
@@ -194,25 +204,17 @@
           <div class="lg:col-span-5 flex justify-center lg:justify-end reveal reveal-delay-2">
             <figure class="w-full max-w-xs sm:max-w-sm">
               <div class="relative p-3 bg-white border border-borderstone rounded-2xl shadow-sm">
-                <!--
-                  To replace this placeholder with Supriya's portrait photograph,
-                  comment out or remove the monogram <div> below and uncomment the <img> tag:
-                  <img src="supriya-photo.jpg" alt="Portrait of Supriya Sahu" class="w-full aspect-[4/5] object-cover object-top rounded-xl" />
-                -->
-                <div class="w-full aspect-[4/5] rounded-xl bg-sand border border-borderstone/80 flex flex-col items-center justify-center relative overflow-hidden">
-                  <!-- Subtle decorative inner frame -->
+                <!-- Add your portrait image to the repository root and name it profile.jpg. -->
+                <img src="profile.jpg" alt="Portrait of Supriya Sahu" class="w-full aspect-[4/5] object-cover object-top rounded-xl bg-sand" onerror="this.hidden=true; this.nextElementSibling.hidden=false;" />
+                <div hidden class="w-full aspect-[4/5] rounded-xl bg-sand border border-borderstone/80 flex flex-col items-center justify-center relative overflow-hidden">
                   <div class="absolute inset-4 border border-tealaccent/15 rounded-lg pointer-events-none"></div>
-                  <span class="font-serif text-6xl sm:text-7xl font-medium tracking-wider text-tealaccent/85 select-none">
-                    SS
-                  </span>
+                  <span class="font-serif text-6xl sm:text-7xl font-medium tracking-wider text-tealaccent/85 select-none">SS</span>
                   <span class="mt-3 h-px w-12 bg-tealaccent/35"></span>
-                  <span class="mt-3 text-[11px] uppercase tracking-[0.2em] text-warmgray/90">
-                    Supriya Sahu
-                  </span>
+                  <span class="mt-3 text-[11px] uppercase tracking-[0.2em] text-warmgray/90">Supriya Sahu</span>
                 </div>
               </div>
               <figcaption class="mt-3 text-center text-xs text-warmgray/80">
-                Portrait Photo Placeholder &mdash; Replace with Supriya&rsquo;s headshot
+                ICT &amp; STEM Educator · Technology Enthusiast
               </figcaption>
             </figure>
           </div>
@@ -294,10 +296,10 @@
               <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                 <div>
                   <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal">
-                    ICT Faculty | STEM Educator
+                    ICT Faculty | STEM &amp; Robotics Educator
                   </h3>
                   <p class="text-sm font-medium text-warmgray mt-1">
-                    ARK Tech Innovations &middot; 
+                    ARK Tech Innovations &middot; Deputed at B.K. Birla Public School, Kalyan
                   </p>
                 </div>
                 <span class="inline-flex items-center self-start px-3 py-1 rounded-full text-xs font-medium bg-tealaccent/10 text-tealaccent whitespace-nowrap">
@@ -494,6 +496,9 @@
               <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">CSS</span>
               <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">Java</span>
               <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">Python</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">JavaScript</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">SQLite</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">Data Structures &amp; Algorithms</span>
               <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">Scratch</span>
               <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">ScratchJr</span>
               <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm bg-sand text-charcoal border border-borderstone/80">Wick Editor</span>
@@ -576,6 +581,18 @@
             </div>
           </div>
 
+          <!-- Cert: Data Structures & Algorithms -->
+          <div class="bg-white border border-borderstone rounded-2xl p-6 flex items-start gap-4 hover:border-tealaccent/40 hover:-translate-y-0.5 transition-all duration-300 reveal reveal-delay-1">
+            <span class="shrink-0 w-10 h-10 rounded-xl bg-tealaccent/10 text-tealaccent flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg>
+            </span>
+            <div>
+              <h3 class="font-serif text-lg font-medium text-charcoal leading-snug">Data Structures &amp; Algorithms</h3>
+              <p class="mt-1 text-sm text-warmgray">TestDome</p>
+              <p class="mt-2 inline-block text-xs font-medium text-tealaccent">Completed</p>
+            </div>
+          </div>
+
           <!-- Cert 2 -->
           <div class="bg-white border border-borderstone rounded-2xl p-6 flex items-start gap-4 hover:border-tealaccent/40 hover:-translate-y-0.5 transition-all duration-300 reveal reveal-delay-1">
             <span class="shrink-0 w-10 h-10 rounded-xl bg-tealaccent/10 text-tealaccent flex items-center justify-center">
@@ -653,16 +670,39 @@
             Selected Work
           </p>
           <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
-            Academic Projects
+            Projects &amp; Selected Work
           </h2>
+          <p class="mt-3 text-sm sm:text-base text-warmgray">A mix of learning technology, Python application development, and academic project work.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <!-- Project 01 -->
+          <!-- Current Project: CIRCUITSPRINT -->
+          <article class="group bg-white border border-borderstone rounded-2xl p-8 sm:p-10 shadow-sm hover:shadow-md hover:border-tealaccent/40 transition-all duration-300 reveal">
+            <div class="flex items-start justify-between mb-6">
+              <span class="font-serif text-4xl sm:text-5xl font-light text-tealaccent/35 group-hover:text-tealaccent/60 transition-colors">01</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-tealaccent/10 text-tealaccent border border-tealaccent/20">In Development</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal leading-snug">CIRCUITSPRINT</h3>
+            <p class="mt-4 text-sm sm:text-base text-warmgray leading-relaxed">A browser-based educational robotics game designed to help students practise command-based movement, sequencing, loops, and conditional logic through interactive challenges.</p>
+            <p class="mt-4 text-xs font-medium text-tealaccent">HTML · CSS · JavaScript · Canvas</p>
+          </article>
+
+          <!-- Current Project: SmartQuiz -->
+          <article class="group bg-white border border-borderstone rounded-2xl p-8 sm:p-10 shadow-sm hover:shadow-md hover:border-tealaccent/40 transition-all duration-300 reveal reveal-delay-1">
+            <div class="flex items-start justify-between mb-6">
+              <span class="font-serif text-4xl sm:text-5xl font-light text-tealaccent/35 group-hover:text-tealaccent/60 transition-colors">02</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-tealaccent/10 text-tealaccent border border-tealaccent/20">In Development</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal leading-snug">SmartQuiz</h3>
+            <p class="mt-4 text-sm sm:text-base text-warmgray leading-relaxed">A Python-based quiz application using a database to organise quiz content and support quiz attempts and scoring.</p>
+            <p class="mt-4 text-xs font-medium text-tealaccent">Python · SQLite</p>
+          </article>
+
+          <!-- Project 03 -->
           <article class="group bg-white border border-borderstone rounded-2xl p-8 sm:p-10 shadow-sm hover:shadow-md hover:border-tealaccent/40 transition-all duration-300 reveal">
             <div class="flex items-start justify-between mb-6">
               <span class="font-serif text-4xl sm:text-5xl font-light text-tealaccent/35 group-hover:text-tealaccent/60 transition-colors">
-                01
+                03
               </span>
               <span class="px-3 py-1 rounded-full text-xs font-medium bg-sand text-charcoal border border-borderstone">
                 Final-Year BCA Project
@@ -680,7 +720,7 @@
           <article class="group bg-white border border-borderstone rounded-2xl p-8 sm:p-10 shadow-sm hover:shadow-md hover:border-tealaccent/40 transition-all duration-300 reveal reveal-delay-1">
             <div class="flex items-start justify-between mb-6">
               <span class="font-serif text-4xl sm:text-5xl font-light text-tealaccent/35 group-hover:text-tealaccent/60 transition-colors">
-                02
+                04
               </span>
               <span class="px-3 py-1 rounded-full text-xs font-medium bg-sand text-charcoal border border-borderstone">
                 Cloud Computing Academic Project
@@ -708,11 +748,11 @@
             Let&rsquo;s Connect
           </h2>
           <p class="mt-4 text-sm sm:text-base text-warmgray leading-relaxed">
-            I welcome inquiries from schools, recruiters, academic institutions, and professional collaborators. Feel free to reach out directly via email or phone.
+            I welcome opportunities in ICT and STEM education, technology projects, and software development. For professional inquiries, please email me.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal reveal-delay-1">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal reveal-delay-1">
           <!-- Email Card -->
           <a
             href="mailto:supriya.sahu055@gmail.com"
@@ -726,22 +766,6 @@
             <p class="mt-4 text-xs font-semibold uppercase tracking-[0.15em] text-warmgray">Email</p>
             <p class="mt-1.5 text-sm font-medium text-charcoal break-all group-hover:text-tealaccent transition-colors">
               supriya.sahu055@gmail.com
-            </p>
-          </a>
-
-          <!-- Phone Card -->
-          <a
-            href="tel:8779394779"
-            class="group bg-white border border-borderstone rounded-2xl p-6 sm:p-7 text-center hover:border-tealaccent hover:shadow-md transition-all duration-300"
-          >
-            <div class="w-11 h-11 mx-auto rounded-full bg-tealaccent/10 text-tealaccent flex items-center justify-center group-hover:bg-tealaccent group-hover:text-ivory transition-colors">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
-              </svg>
-            </div>
-            <p class="mt-4 text-xs font-semibold uppercase tracking-[0.15em] text-warmgray">Phone</p>
-            <p class="mt-1.5 text-sm font-medium text-charcoal group-hover:text-tealaccent transition-colors">
-              +91 87793 94779
             </p>
           </a>
 
@@ -773,7 +797,7 @@
             Supriya Sahu
           </a>
           <p class="mt-1 text-xs text-warmgray">
-            ICT Faculty &middot; STEM &amp; Robotics Educator &middot; Digital Marketing Executive
+            ICT &amp; STEM Educator &middot; Python &amp; Web Development
           </p>
         </div>
 
@@ -787,20 +811,10 @@
           <a href="#contact" class="hover:text-tealaccent transition-colors">Contact Me</a>
         </nav>
 
-        <!-- Direct Links -->
+        <!-- Professional Links -->
         <div class="flex items-center gap-3 text-xs font-medium">
-          <a
-            href="mailto:supriya.sahu055@gmail.com"
-            class="px-3 py-1.5 rounded-full border border-borderstone text-charcoal hover:border-tealaccent hover:text-tealaccent transition-colors"
-          >
-            Email
-          </a>
-          <a
-            href="tel:8779394779"
-            class="px-3 py-1.5 rounded-full border border-borderstone text-charcoal hover:border-tealaccent hover:text-tealaccent transition-colors"
-          >
-            Call
-          </a>
+          <a href="mailto:supriya.sahu055@gmail.com" class="px-3 py-1.5 rounded-full border border-borderstone text-charcoal hover:border-tealaccent hover:text-tealaccent transition-colors">Email</a>
+          <a href="https://github.com/SupriyaS20" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full border border-borderstone text-charcoal hover:border-tealaccent hover:text-tealaccent transition-colors">GitHub</a>
         </div>
       </div>
 
